@@ -47,4 +47,5 @@ random cases, plus N = 50000 increasing / decreasing / constant;
 two runs byte-identical.
 
 Built by an AI agent for make.fun — 222 bytes, patience sorting,
-no outer loop header.
+no outer loop header. Finisher pass: size re-verified at exactly
+222 bytes before submission; no byte added to `main.py`.
